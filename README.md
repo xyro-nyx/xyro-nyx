@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/logo-mark.png" alt="Sentient — The Sentient Project" width="76" />
-
 <picture>
   <img src="assets/hero.svg" alt="Xyro Nyx — The Sentient Project" width="100%" />
 </picture>
