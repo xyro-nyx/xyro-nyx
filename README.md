@@ -7,7 +7,7 @@
 <p>
   <a href="https://thesentientproject.github.io/"><img src="https://img.shields.io/badge/Portal-thesentientproject.github.io-6366f1?style=flat-square" alt="Portal" /></a>
   <a href="https://github.com/thesentientproject"><img src="https://img.shields.io/badge/Org-thesentientproject-7c3aed?style=flat-square" alt="Organization" /></a>
-  <a href="https://github.com/xyro-nyx/sentient"><img src="https://img.shields.io/badge/Monorepo-sentient-10b981?style=flat-square" alt="Sentient Monorepo" /></a>
+  <a href="https://github.com/xyro-nyx/sentient"><img src="https://img.shields.io/badge/Repository-sentient-10b981?style=flat-square" alt="Sentient Repository" /></a>
   <a href="https://github.com/xyro-nyx/sentient/tree/main/gateway"><img src="https://img.shields.io/badge/Gateway-v2.1.0-0ea5e9?style=flat-square" alt="Gateway" /></a>
   <a href="https://github.com/xyro-nyx/sentient/tree/main/web"><img src="https://img.shields.io/badge/Web-UI-06b6d4?style=flat-square" alt="Web UI" /></a>
   <a href="https://github.com/xyro-nyx/sentient/tree/main/mobile"><img src="https://img.shields.io/badge/Mobile-Expo-7c3aed?style=flat-square" alt="Mobile" /></a>
@@ -21,7 +21,7 @@
 
 I build **zero-cost, edge-native AI infrastructure and coding-agent tooling** under **[The Sentient Project](https://github.com/thesentientproject)**. My work focuses on eliminating single-provider bottlenecks so tools like **OpenCode**, **Claude Code**, **Codex CLI**, and **MCP clients** stay fast, autonomous, and resilient on free tiers.
 
-Everything ships from one place — the **[`sentient` monorepo](https://github.com/xyro-nyx/sentient)** — so the gateway, web UI, and mobile client are versioned and released together.
+Everything ships from one place — the **[`sentient` repository](https://github.com/xyro-nyx/sentient)** — so the gateway, web UI, and mobile client are versioned and released together.
 
 ---
 
@@ -29,7 +29,7 @@ Everything ships from one place — the **[`sentient` monorepo](https://github.c
 
 | Project | Role | Highlights |
 |---|---|---|
-| [**`xyro-nyx/sentient`**](https://github.com/xyro-nyx/sentient) | **Monorepo — Gateway · Web · Mobile** | Single home for the full Sentient stack with preserved history, shared docs, and consistent tooling. |
+| [**`xyro-nyx/sentient`**](https://github.com/xyro-nyx/sentient) | **Repository — Gateway · Web · Mobile** | Single home for the full Sentient stack with preserved history, shared docs, and consistent tooling. |
 | [**`sentient/gateway`**](https://github.com/xyro-nyx/sentient/tree/main/gateway) | **Edge &amp; Self-Hosted AI Router (`v2.1.0`)** | Zero-pause auto-swap, Warm-Baton spreading, 10-min canary healer, stream shield, OpenAI / Anthropic / Responses / MCP (`18` tools) across Cloudflare Workers, Docker, Linux, macOS, Windows, Raspberry Pi &amp; Termux. |
 | [**`sentient/web`**](https://github.com/xyro-nyx/sentient/tree/main/web) | **Web Chat &amp; Studio UI** | React 18 + TypeScript + Vite + Tailwind frontend with streaming chat, virtual models (`gateway-coder`/`agent`/`fast`), Canary Heal controls, and Cloudflare Pages deployment. |
 | [**`sentient/mobile`**](https://github.com/xyro-nyx/sentient/tree/main/mobile) | **Mobile Client** | Cross-platform Expo / React Native app for the gateway, with voice, notifications, and Bluetooth device support. |
@@ -57,5 +57,5 @@ Everything ships from one place — the **[`sentient` monorepo](https://github.c
 ---
 
 <div align="center">
-  <sub>Focused on resilient open-source developer infrastructure · <a href="https://github.com/xyro-nyx/sentient">sentient monorepo</a> · <a href="https://thesentientproject.github.io/">thesentientproject.github.io</a></sub>
+  <sub>Focused on resilient open-source developer infrastructure · <a href="https://github.com/xyro-nyx/sentient">sentient repository</a> · <a href="https://thesentientproject.github.io/">thesentientproject.github.io</a></sub>
 </div>
