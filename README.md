@@ -25,8 +25,8 @@ I build **zero-cost, edge-native AI infrastructure and coding-agent tooling** un
 
 | Project | Role | Highlights |
 |---|---|---|
-| [**`xyro-nyx/sentient-gateway`**](https://github.com/xyro-nyx/sentient-gateway) | **Edge AI Inference Router** | Zero-pause auto-swap, Warm-Baton headroom spreading, 10-min cron canary healer, adaptive compaction, OpenAI / Anthropic / Responses / MCP (`18` tools) on Cloudflare Workers. |
-| [**`xyro-nyx/sentient-web`**](https://github.com/xyro-nyx/sentient-web) | **Web Chat &amp; Studio UI** | React 18 + TypeScript + Vite + Tailwind frontend with streaming chat, workspace personas, agent loop, image generation, and gateway dashboard integration. |
+| [**`xyro-nyx/sentient-gateway`**](https://github.com/xyro-nyx/sentient-gateway) | **Edge &amp; Self-Hosted AI Router (`v2.1.0`)** | Zero-pause auto-swap, Warm-Baton spreading, 10-min canary healer, stream shield, OpenAI / Anthropic / Responses / MCP (`18` tools) across Cloudflare Workers, Docker, Linux, macOS, Windows, Raspberry Pi &amp; Termux. |
+| [**`xyro-nyx/sentient-web`**](https://github.com/xyro-nyx/sentient-web) | **Web Chat &amp; Studio UI** | React 18 + TypeScript + Vite + Tailwind frontend with streaming chat, virtual models (`gateway-coder`/`agent`/`fast`), Canary Heal controls, and Cloudflare Pages deployment. |
 | [**`thesentientproject/thesentientproject.github.io`**](https://thesentientproject.github.io/) | **Project Portal** | Live architecture overview, client setup reference, and public entry point for The Sentient Project. |
 | [**`xyro-nyx/phibi-chubi`**](https://github.com/xyro-nyx/phibi-chubi) | **Pet Asset Registry** | Community animated sprite pack (`antigem-pet-index` v1, 8 animations / 28 frames, CC-BY-4.0). |
 
@@ -36,6 +36,7 @@ I build **zero-cost, edge-native AI infrastructure and coding-agent tooling** un
 
 <p>
   <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
