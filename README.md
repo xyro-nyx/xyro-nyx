@@ -7,8 +7,8 @@
 Zero-cost, edge-native AI infrastructure and coding-agent tooling.
 
 [Website](https://thesentientproject.github.io/) ·
-[Sentient Inference](https://github.com/xyro-nyx/sentient-inference) ·
-[Sentient Override](https://github.com/xyro-nyx/sentient-override) ·
+[Sentient Inference](https://github.com/thesentientproject/sentient-inference) ·
+[Sentient Override](https://github.com/thesentientproject/sentient-override) ·
 [Sponsor](https://github.com/sponsors/xyro-nyx)
 
 </div>
@@ -20,8 +20,8 @@ Repositories in the order a visitor should read them:
 | # | Repository | What it is |
 |---|---|---|
 | 1 | [thesentientproject.github.io](https://github.com/xyro-nyx/thesentientproject.github.io) | Project website and portal |
-| 2 | [sentient-inference](https://github.com/xyro-nyx/sentient-inference) | AI inference gateway: OpenAI/Anthropic/Responses-compatible routing across free providers, on Cloudflare Workers, Docker, Linux, macOS, Windows, Raspberry Pi, and Termux. Includes the web and mobile clients. |
-| 3 | [sentient-override](https://github.com/xyro-nyx/sentient-override) | Browser extension that lets AI agents drive Firefox and Chromium tabs (navigate, snapshot, click, fill, type, screenshot, clipboard, element picker) over a local MCP companion. |
+| 2 | [sentient-inference](https://github.com/thesentientproject/sentient-inference) | AI inference gateway: OpenAI/Anthropic/Responses-compatible routing across free providers, on Cloudflare Workers, Docker, Linux, macOS, Windows, Raspberry Pi, and Termux. Includes the web and mobile clients. |
+| 3 | [sentient-override](https://github.com/thesentientproject/sentient-override) | Browser extension that lets AI agents drive Firefox and Chromium tabs (navigate, snapshot, click, fill, type, screenshot, clipboard, element picker) over a local MCP companion. |
 | 4 | [netmoat](https://github.com/xyro-nyx/netmoat) | No-root Android firewall. Per-app blocking, data limits, DNS lab, always-on VPN. |
 
 ## Other projects
